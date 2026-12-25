@@ -415,3 +415,11 @@ ping-widget/
 ---
 
 Hecho para quedarse en el escritorio y no molestar. Si algo falla, abre una *issue* con la salida de `python3 ping_widget.py` y tu versión de escritorio.
+
+---
+
+<div align="center">
+
+**Telonious** · [www.rph.cu](https://www.rph.cu)
+
+</div>
